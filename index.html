@@ -3,9 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://byoicngamgtcfrqsechh.supabase.co; media-src blob: https://byoicngamgtcfrqsechh.supabase.co; connect-src https://byoicngamgtcfrqsechh.supabase.co wss://byoicngamgtcfrqsechh.supabase.co; font-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://byoicngamgtcfrqsechh.supabase.co; media-src blob: https://byoicngamgtcfrqsechh.supabase.co; connect-src https://byoicngamgtcfrqsechh.supabase.co wss://byoicngamgtcfrqsechh.supabase.co; font-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="no-referrer">
-<meta name="strix-verification" content="strix-verify-184057fbf3c8716836b49d083a412c39">
 <title>anon chat</title>
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="stylesheet" href="style.css">
@@ -82,6 +81,7 @@
 <div id="overlay"><div id="modalBody"></div></div>
 <div id="lightbox"><img alt=""></div>
 <div id="tip"></div>
+<div id="gate" hidden></div>
 <div id="toast"></div>
 
 <script src="vendor/supabase.js"></script>
