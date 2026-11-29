@@ -426,3 +426,13 @@ header .title{font-size:17px}
 .drop-before{box-shadow:inset 0 2px 0 var(--blurple)}
 .drop-after{box-shadow:inset 0 -2px 0 var(--blurple)}
 .drop-into{background:rgba(88,101,242,.22);border-radius:4px}
+
+/* pings, notification lock, 2FA */
+.mt.every{background:rgba(250,166,26,.25);color:#ffd9a0}
+#gate{position:fixed;inset:0;z-index:85;background:#1e1f22;display:flex;align-items:center;justify-content:center;padding:24px;animation:fadeIn .25s}
+.gatebox{background:var(--bg);border-radius:12px;padding:36px;max-width:460px;width:100%;text-align:center;box-shadow:0 8px 40px #0008}
+.gatebox h2{margin:12px 0 8px;font-size:22px}.gatebox p{color:var(--muted);margin:0 0 14px}.gatebox .gerr{color:#ff8a8d}
+.gatebox .gico{color:var(--blurple);display:flex;justify-content:center}.gatebox .gico .ic{width:44px;height:44px}
+.gatebox .row{display:flex;gap:12px;margin-top:22px}
+.qr{display:flex;justify-content:center;background:#fff;border-radius:8px;padding:10px;margin-bottom:16px}
+.qr img{width:200px;height:200px}
