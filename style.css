@@ -436,3 +436,7 @@ header .title{font-size:17px}
 .gatebox .row{display:flex;gap:12px;margin-top:22px}
 .qr{display:flex;justify-content:center;background:#fff;border-radius:8px;padding:10px;margin-bottom:16px}
 .qr img{width:200px;height:200px}
+
+/* secondary buttons must not inherit the settings-section ".sec" spacing */
+.btn.sec{margin-top:0;padding:10px 16px;border-top:0}
+.btn.sec.sm{padding:6px 12px}
