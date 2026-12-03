@@ -440,3 +440,7 @@ header .title{font-size:17px}
 /* secondary buttons must not inherit the settings-section ".sec" spacing */
 .btn.sec{margin-top:0;padding:10px 16px;border-top:0}
 .btn.sec.sm{padding:6px 12px}
+
+/* shift extras: delete is red from the start */
+.bar .xs.dg{color:var(--red)}
+.bar .xs.dg:hover{background:rgba(242,63,67,.18);color:#ff5c5f}
