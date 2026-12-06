@@ -497,3 +497,32 @@ header .title{font-size:17px}
 .compact .msg:not(.grp){margin-top:6px}.compact .msg{padding-top:1px;padding-bottom:1px}
 .calm *,.calm *::before,.calm *::after{animation-duration:.001ms!important;transition-duration:.001ms!important}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001ms!important;transition-duration:.001ms!important}}
+
+/* Twemoji images, jumbo emoji-only messages */
+.emoji{width:1.375em;height:1.375em;vertical-align:-.32em;object-fit:contain;display:inline-block;margin:0 .04em}
+.body.jumbo{line-height:1.1}.body.jumbo .emoji{width:3.1em;height:3.1em;vertical-align:-.45em}
+.rx .emoji{width:18px;height:18px;vertical-align:middle}
+.bar .emoji{width:20px;height:20px;vertical-align:middle}
+#ac .ae .emoji{width:24px;height:24px;vertical-align:middle}
+.po .emoji,.poll .emoji{width:1.2em;height:1.2em}
+/* Discord-style emoji picker */
+#picker{width:432px;height:430px;display:flex;flex-direction:column;padding:0;overflow:hidden;background:#2b2d31}
+.pk-top{display:flex;gap:8px;padding:12px;align-items:center;border-bottom:1px solid #1e1f22}
+.pk-search{flex:1}
+.pk-search input{width:100%;background:#1e1f22;border:1px solid transparent;border-radius:6px;padding:9px 12px;outline:none;font-size:14px;transition:border-color .15s}
+.pk-search input:focus{border-color:var(--blurple)}
+.pk-skin{width:38px;height:38px;border-radius:6px;display:flex;align-items:center;justify-content:center;transition:background .12s}
+.pk-skin:hover{background:#404249}.pk-skin .emoji{width:24px;height:24px}
+.pk-body{display:flex;flex:1;min-height:0}
+.pk-rail{width:48px;display:flex;flex-direction:column;gap:2px;padding:8px 5px;border-right:1px solid #1e1f22;overflow:auto;flex-shrink:0}
+.pk-rail button{height:38px;border-radius:8px;display:flex;align-items:center;justify-content:center;transition:background .12s}
+.pk-rail button:hover{background:#404249}.pk-rail .emoji{width:22px;height:22px}
+#picker .eg{flex:1;overflow-y:auto;padding:0 10px 8px}
+#picker .eh{position:sticky;top:0;background:#2b2d31;z-index:1;padding:10px 2px 6px;font-size:12px;font-weight:700;color:var(--muted);text-transform:uppercase}
+#picker .er{display:grid;grid-template-columns:repeat(9,1fr);gap:2px}
+#picker .er button{aspect-ratio:1;border-radius:6px;display:flex;align-items:center;justify-content:center;transition:background .1s,transform .1s}
+#picker .er button:hover{background:#404249;transform:scale(1.12)}
+#picker .er .emoji{width:28px;height:28px;margin:0;vertical-align:middle}
+#picker .ef{height:48px}#picker .ef .pv .emoji{width:32px;height:32px;vertical-align:middle}
+/* locked composer (announcement channels) */
+#composer.locked{opacity:.6}#composer.locked .iconbtn{pointer-events:none}#composer.locked textarea{cursor:not-allowed}
