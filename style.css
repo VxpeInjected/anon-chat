@@ -526,3 +526,13 @@ header .title{font-size:17px}
 #picker .ef{height:48px}#picker .ef .pv .emoji{width:32px;height:32px;vertical-align:middle}
 /* locked composer (announcement channels) */
 #composer.locked{opacity:.6}#composer.locked .iconbtn{pointer-events:none}#composer.locked textarea{cursor:not-allowed}
+
+/* shift extras: delete is always red, utmost right */
+.bar button.xs.dg,.bar button.xs.dg .sv{color:#f23f43!important;stroke:#f23f43}
+.bar button.xs.dg:hover{background:rgba(242,63,67,.2)}
+/* connection lost page */
+#lost{position:fixed;inset:0;z-index:300;background:#1e1f22;display:none;align-items:center;justify-content:center;padding:24px;text-align:center}
+#lost.show{display:flex}
+.lostbox h2{margin:22px 0 8px;font-size:24px}.lostbox p{margin:0;color:var(--muted);max-width:340px}
+.spin{width:54px;height:54px;border-radius:50%;border:5px solid #2b2d31;border-top-color:var(--blurple);margin:0 auto;animation:spin 1s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
