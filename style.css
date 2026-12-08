@@ -536,3 +536,7 @@ header .title{font-size:17px}
 .lostbox h2{margin:22px 0 8px;font-size:24px}.lostbox p{margin:0;color:var(--muted);max-width:340px}
 .spin{width:54px;height:54px;border-radius:50%;border:5px solid #2b2d31;border-top-color:var(--blurple);margin:0 auto;animation:spin 1s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
+
+/* show earlier messages */
+.older{display:block;margin:6px auto 10px;padding:6px 16px;border-radius:14px;background:#2b2d31;color:var(--muted);font-size:13px;font-weight:600;transition:background .15s,color .15s}
+.older:hover{background:#35373c;color:#fff}
