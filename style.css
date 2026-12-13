@@ -540,3 +540,8 @@ header .title{font-size:17px}
 /* show earlier messages */
 .older{display:block;margin:6px auto 10px;padding:6px 16px;border-radius:14px;background:#2b2d31;color:var(--muted);font-size:13px;font-weight:600;transition:background .15s,color .15s}
 .older:hover{background:#35373c;color:#fff}
+
+/* honeypot, reports, read-only status panel */
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0;pointer-events:none}
+.rep small{color:var(--muted)}
+.meinfo{cursor:default}.me .meinfo:hover{background:none}
